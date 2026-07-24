@@ -1,0 +1,9 @@
+# Ignore model files if they are too large (optional)
+# spam_model.pkl
+# vectorizer.pkl
+
+# Ignore Python cache & virtual environment
+__pycache__/
+*.pyc
+.env
+venv/
